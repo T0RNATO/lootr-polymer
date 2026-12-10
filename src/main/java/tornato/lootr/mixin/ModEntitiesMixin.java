@@ -5,6 +5,7 @@ import net.minecraft.world.entity.EntityType;
 //? if >=26.2
 //import net.minecraft.world.entity.EntityTypes;
 import noobanidus.mods.lootr.common.entity.LootrChestMinecartEntity;
+import noobanidus.mods.lootr.common.entity.LootrItemFrame;
 import noobanidus.mods.lootr.fabric.init.ModEntities;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -17,6 +18,7 @@ public class ModEntitiesMixin {
         //~if >=26.2 'EntityType.' -> 'EntityTypes.' {
         //noinspection unchecked
         PolymerEntityUtils.registerOverlay((EntityType<LootrChestMinecartEntity>) entry, _ -> _ -> EntityType.CHEST_MINECART);
+        PolymerEntityUtils.registerOverlay((EntityType<LootrItemFrame>) entry, _ -> _ -> EntityType.ITEM_FRAME);
         //~}
         return entry;
     }
